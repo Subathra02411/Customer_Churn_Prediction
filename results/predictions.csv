@@ -1,0 +1,6 @@
+customerID,Churn_Probability,Predicted_Churn
+NEW001,0.6879,Yes
+NEW002,0.0783,No
+NEW003,0.8884,Yes
+NEW004,0.1065,No
+NEW005,0.0854,No
